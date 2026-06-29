@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="fengxiongsheng@10.12.19.65:2000 key" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="fengxiongsheng@10.12.19.65:2000 key">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/record_fxs" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>
